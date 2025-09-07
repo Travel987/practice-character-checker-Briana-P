@@ -1,0 +1,20 @@
+// Character Checker Program
+// This program asks the user for a word/phrase and an index number,
+// then prints out the character at that position.
+
+const readlineSync = require('readline-sync');
+
+// Step 1: Ask the user for a word or phrase
+let word = readlineSync.question("Enter a word or phrase: ");
+
+// Step 2: Ask the user for an index number
+let index = readlineSync.question("Enter an index number: ");
+
+// Step 3: Convert the index input to a number
+index = Number(index);
+
+// Step 4: Use bracket notation to get the character
+let character = word[index];
+
+// Step 5: Print out the character
+console.log("The character at index " + index + " is: " + character);
